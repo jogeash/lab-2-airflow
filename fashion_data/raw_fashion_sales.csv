@@ -1,0 +1,31 @@
+order_id,customer_id,product_name,category,size,color,quantity,unit_price,discount_percent,order_date
+ORD001,CUST1001,Classic Cotton T-Shirt,Tops,M,White,2,29.99,10,2024-01-15
+ORD002,CUST1002,Slim Fit Denim Jeans,Bottoms,32,Blue,1,79.99,0,2024-01-15
+ORD003,CUST1003,Floral Summer Dress,Dresses,S,Pink,1,89.99,15,2024-01-16
+ORD004,CUST1004,Leather Ankle Boots,Footwear,8,Black,1,149.99,0,2024-01-16
+ORD005,CUST1005,Wool Blend Sweater,Tops,L,Navy,1,69.99,20,2024-01-17
+ORD006,CUST1006,High-Waist Yoga Pants,Activewear,M,Black,2,49.99,0,2024-01-17
+ORD007,CUST1007,Casual Blazer,Outerwear,M,Grey,1,129.99,10,2024-01-18
+ORD008,CUST1008,Silk Scarf,Accessories,ONE SIZE,Red,3,24.99,0,2024-01-18
+ORD009,CUST1009,Running Sneakers,Footwear,9,White,1,119.99,25,2024-01-19
+ORD010,CUST1010,Striped Polo Shirt,Tops,L,Navy,2,39.99,0,2024-01-19
+ORD011,CUST1011,Maxi Evening Gown,Dresses,M,Black,1,199.99,0,2024-01-20
+ORD012,CUST1012,Denim Jacket,Outerwear,S,Blue,1,89.99,15,2024-01-20
+ORD013,CUST1013,Sports Bra,Activewear,M,Pink,2,34.99,0,2024-01-21
+ORD014,CUST1014,Chino Pants,Bottoms,34,Khaki,1,59.99,10,2024-01-21
+ORD015,CUST1015,Leather Handbag,Accessories,ONE SIZE,Brown,1,179.99,0,2024-01-22
+ORD016,CUST1001,V-Neck Cardigan,Tops,M,Beige,1,54.99,20,2024-01-22
+ORD017,CUST1016,Cocktail Dress,Dresses,S,Red,1,149.99,0,2024-01-23
+ORD018,CUST1017,Winter Parka,Outerwear,L,Black,1,249.99,15,2024-01-23
+ORD019,CUST1018,Compression Leggings,Activewear,S,Black,1,44.99,0,2024-01-24
+ORD020,CUST1019,Chelsea Boots,Footwear,10,Brown,1,139.99,10,2024-01-24
+ORD021,CUST1020,Graphic T-Shirt,Tops,XL,Black,3,24.99,0,2024-01-25
+ORD022,CUST1021,Pleated Midi Skirt,Bottoms,M,Navy,1,64.99,0,2024-01-25
+ORD023,CUST1022,Crossbody Bag,Accessories,ONE SIZE,Tan,1,69.99,15,2024-01-26
+ORD024,CUST1023,Hooded Sweatshirt,Tops,L,Grey,2,49.99,0,2024-01-26
+ORD025,CUST1024,Wrap Dress,Dresses,M,Floral,1,79.99,20,2024-01-27
+ORD026,CUST1025,Trail Running Shoes,Footwear,8.5,Grey,1,129.99,0,2024-01-27
+ORD027,CUST1026,Cargo Shorts,Bottoms,32,Olive,2,39.99,10,2024-01-28
+ORD028,CUST1027,Bomber Jacket,Outerwear,M,Black,1,159.99,0,2024-01-28
+ORD029,CUST1028,Tank Top,Activewear,S,White,3,19.99,0,2024-01-29
+ORD030,CUST1029,Statement Necklace,Accessories,ONE SIZE,Gold,1,44.99,15,2024-01-29

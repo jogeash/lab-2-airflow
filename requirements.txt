@@ -1,0 +1,17 @@
+apache-airflow==2.8.1
+pandas==2.1.4
+psycopg2-binary==2.9.9
+```
+
+---
+
+### 9. `.gitignore`
+```
+__pycache__/
+*.pyc
+logs/
+.env
+fashion_data/extracted_*.csv
+fashion_data/transformed_*.csv
+*.db
+.DS_Store
